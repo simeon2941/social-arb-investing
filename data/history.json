@@ -1,13 +1,1 @@
-{
-  "NVDA": {
-    "count": 1,
-    "sentiment_sum": 0.1,
-    "sources": [
-      "GoogleTrends"
-    ],
-    "trend_sentiment": 3.2965879265091864,
-    "bullish_vol": 1256,
-    "bearish_vol": 380,
-    "current_price": 132.97000122070312
-  }
-}
+{}
