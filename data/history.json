@@ -1,1 +1,13 @@
-{}
+{
+  "COST": {
+    "count": 1,
+    "sentiment_sum": 0.1,
+    "sources": [
+      "GoogleTrends"
+    ],
+    "trend_sentiment": 2.985663082437276,
+    "bullish_vol": 4165,
+    "bearish_vol": 1394,
+    "current_price": 1046.5699462890625
+  }
+}
