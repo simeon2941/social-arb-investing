@@ -1,13 +1,24 @@
 {
-  "COIN": {
+  "BA": {
     "count": 1,
     "sentiment_sum": 0.1,
     "sources": [
       "GoogleTrends"
     ],
-    "trend_sentiment": 1.0681074001309758,
-    "bullish_vol": 3262,
-    "bearish_vol": 3053,
-    "current_price": 101.72000122070312
+    "trend_sentiment": 8.708333333333334,
+    "bullish_vol": 1463,
+    "bearish_vol": 167,
+    "current_price": 162.22000122070312
+  },
+  "AMZN": {
+    "count": 1,
+    "sentiment_sum": 0.1,
+    "sources": [
+      "GoogleTrends"
+    ],
+    "trend_sentiment": 6.2105263157894735,
+    "bullish_vol": 472,
+    "bearish_vol": 75,
+    "current_price": 274.2099914550781
   }
 }
