@@ -1,1 +1,13 @@
-{}
+{
+  "AAPL": {
+    "count": 1,
+    "sentiment_sum": 0.1,
+    "sources": [
+      "GoogleTrends"
+    ],
+    "trend_sentiment": 2.5533333333333332,
+    "bullish_vol": 766,
+    "bearish_vol": 299,
+    "current_price": 345.6700134277344
+  }
+}
