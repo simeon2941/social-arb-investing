@@ -1,6 +1,6 @@
 [
   {
-    "ticker": "UBER",
+    "ticker": "KR",
     "signal_strength": 1,
     "velocity": 1,
     "avg_sentiment": 0.1,
@@ -16,14 +16,14 @@
       "sources": [
         "GoogleTrends"
       ],
-      "trend_sentiment": 7.845170454545454,
-      "bullish_vol": 5523,
-      "bearish_vol": 703,
-      "current_price": 57.60499954223633
+      "trend_sentiment": 3.696,
+      "bullish_vol": 462,
+      "bearish_vol": 124,
+      "current_price": 68.0999984741211
     },
-    "current_price": 57.60499954223633,
-    "trend_sentiment": 7.845170454545454,
-    "bullish_search_vol": 5523,
-    "bearish_search_vol": 703
+    "current_price": 68.0999984741211,
+    "trend_sentiment": 3.696,
+    "bullish_search_vol": 462,
+    "bearish_search_vol": 124
   }
 ]
