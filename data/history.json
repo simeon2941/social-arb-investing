@@ -1,1 +1,13 @@
-{}
+{
+  "UBER": {
+    "count": 1,
+    "sentiment_sum": 0.1,
+    "sources": [
+      "GoogleTrends"
+    ],
+    "trend_sentiment": 7.845170454545454,
+    "bullish_vol": 5523,
+    "bearish_vol": 703,
+    "current_price": 57.60499954223633
+  }
+}
