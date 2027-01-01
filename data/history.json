@@ -1,13 +1,1 @@
-{
-  "KR": {
-    "count": 1,
-    "sentiment_sum": 0.1,
-    "sources": [
-      "GoogleTrends"
-    ],
-    "trend_sentiment": 3.696,
-    "bullish_vol": 462,
-    "bearish_vol": 124,
-    "current_price": 68.0999984741211
-  }
-}
+{}
